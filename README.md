@@ -1,5 +1,10 @@
 # Algorithm2026
 
+### Homework7
+[Kruskal_MST](./homework/Kruskal_MST.pde).  
+<img width="3072" height="1214" alt="화면 기록 2026-11-27 오후 1 03 31" src="https://github.com/user-attachments/assets/2cac8a8d-3820-49c4-b5c9-b44b24a2b4e8" />
+
+
 ### Homework6
 [BFS and DFS for a graph](./homework/GraphSearch.pde).  
 <img width="1460" height="523" alt="image" src="https://github.com/user-attachments/assets/60666430-cb9d-449c-ab5a-30c2681b6b65" />  
